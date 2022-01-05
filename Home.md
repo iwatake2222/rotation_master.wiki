@@ -1,1 +1,3 @@
-Welcome to the rotation_master wiki!
+# Wiki
+## Contents
+- [How to Build](https://github.com/iwatake2222/rotation_master/wiki/How-to-Build)
