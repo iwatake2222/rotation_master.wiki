@@ -8,7 +8,6 @@ git submodule update --init --recursive --recommend-shallow --depth 1
 ```
 
 # Build and Run
-
 ## Build in Linux
 - Create a docker container if needed
     - please modify options for your environment
@@ -27,13 +26,14 @@ apt install -y cmake g++
 apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev
 ```
 
-- Build
+- Build and Run
 
 ```sh
 cd <path-to-rotation_master>/desktop/
 mkdir -p build && cd build
 cmake ..
 make -j4
+
 ./rotation_master
 ```
 
@@ -58,3 +58,9 @@ ctest
 ## Test in Windows
 - After building the project in Visual Studio, open `Test Explorer` and click `Run All Tests`
 
+# Measure coverage
+## Linux
+```sh
+cd <path-to-rotation_master>/desktop/
+bash ./run_coverage.sh
+```
