@@ -1,6 +1,6 @@
 # Download the application
 - Find the latest release
-    - https://github.com/iwatake2222/rotation_master/releases
+    - https://github.com/iwatake2222/rotation_master/releases/latest
 - Download the application for your environment
     - Windows 10/11 64-bit: rotation_master_windows-2019_x64.zip
     - Linux (Ubuntu 20.04): rotation_master_ubuntu-20.04_x64.tgz
