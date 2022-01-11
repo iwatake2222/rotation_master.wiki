@@ -20,7 +20,7 @@ apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev li
 todo
 
 # Instructions
-![instructions](https://user-images.githubusercontent.com/11009876/148988504-935af984-5249-4387-8dcc-98e2114649a6.jpg)
+![image](https://user-images.githubusercontent.com/11009876/148997933-0d909ca6-1f50-4b95-bbf2-b33f22cdd10a.png)
 
 ## Convert
 1. Change values in the input area
@@ -31,7 +31,7 @@ todo
 2. The input values of the selected representation are converted to all the other representations, and the results are shown in the converted values area
 
 ## Camera Control
-- `GoAround` mode: camera moves go-around the origin
+- `Revolution` mode: camera moves around the origin
     - Right mouse button drag: rotate camera
     - Scroll mouse wheel: move forward/backward camera
 - `Free` mode: camera moves freely
