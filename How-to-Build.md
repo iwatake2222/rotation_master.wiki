@@ -1,4 +1,4 @@
-# Get code
+# Download code
 ```sh
 # git clone git@github.com:iwatake2222/rotation_master.git
 git clone https://github.com/iwatake2222/rotation_master.git
