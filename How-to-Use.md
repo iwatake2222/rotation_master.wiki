@@ -7,7 +7,8 @@
     - MacOS: rotation_master_macos-10.15.tgz
 - Note:
     - It's not tested in MacOS
-    - You can also build the application by yourself. https://github.com/iwatake2222/rotation_master/wiki/How-to-Build
+    - You can also build the application by yourself if you want
+        - https://github.com/iwatake2222/rotation_master/wiki/How-to-Build
 
 # Requirements
 ## Linux
