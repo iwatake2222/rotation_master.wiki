@@ -7,6 +7,7 @@
     - MacOS: rotation_master_macos-10.15.tgz
 - Note:
     - It's not tested in MacOS
+    - You can also build the application by yourself. https://github.com/iwatake2222/rotation_master/wiki/How-to-Build
 
 # Requirements
 ## Linux
@@ -18,7 +19,7 @@ apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev li
 todo
 
 # Instructions
-![screen_shot](https://user-images.githubusercontent.com/11009876/148936941-e5f21953-7321-4b35-8a86-5a54bcd981ca.jpg)
+![instructions](https://user-images.githubusercontent.com/11009876/148983550-7d0dada8-5c46-490f-ac3a-d793c33e8a5b.jpg)
 
 ## Convert
 1. Change values in the input area
