@@ -19,6 +19,15 @@ apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev li
 ## MacOS
 todo
 
+# How to Run
+## Linux and MacOS
+```sh
+./rotation_master
+```
+
+## Windows
+- Double click the executable file
+
 # Instructions
 ![image](https://user-images.githubusercontent.com/11009876/148997933-0d909ca6-1f50-4b95-bbf2-b33f22cdd10a.png)
 
