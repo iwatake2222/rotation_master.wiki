@@ -20,7 +20,7 @@ apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev li
 todo
 
 # Instructions
-![instructions](https://user-images.githubusercontent.com/11009876/148983550-7d0dada8-5c46-490f-ac3a-d793c33e8a5b.jpg)
+![instructions](https://user-images.githubusercontent.com/11009876/148988504-935af984-5249-4387-8dcc-98e2114649a6.jpg)
 
 ## Convert
 1. Change values in the input area
