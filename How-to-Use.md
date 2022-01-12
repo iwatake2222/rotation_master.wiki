@@ -4,9 +4,8 @@
 - Download the application for your environment
     - Windows 10/11 64-bit: rotation_master_windows-2019_x64.zip
     - Linux (Ubuntu 20.04): rotation_master_ubuntu-20.04_x64.tgz
-    - MacOS: rotation_master_macos-10.15.tgz
+    - ~~MacOS: rotation_master_macos-10.15.tgz~~
 - Note:
-    - It's not tested in MacOS
     - You can also build the application by yourself if you want
         - https://github.com/iwatake2222/rotation_master/wiki/How-to-Build
 
