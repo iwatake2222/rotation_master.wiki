@@ -1,4 +1,9 @@
-# Download the application
+# Use on a browser
+- https://iwatake2222.github.io/rotation_master/rotation_master.html
+    - still under development
+
+# Use desktop application
+## Download the application
 - Find the latest release
     - https://github.com/iwatake2222/rotation_master/releases/latest
 - Download the application for your environment
@@ -9,22 +14,22 @@
     - You can also build the application by yourself if you want
         - https://github.com/iwatake2222/rotation_master/wiki/How-to-Build
 
-# Requirements
-## Linux
+## Requirements
+### Linux
 ```sh
 apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev
 ```
 
-## MacOS
+### MacOS
 todo
 
-# How to Run
-## Linux and MacOS
+## How to Run
+### Linux and MacOS
 ```sh
 ./rotation_master
 ```
 
-## Windows
+### Windows
 - Double click the executable file
 
 # Instructions
