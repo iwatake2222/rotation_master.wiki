@@ -32,7 +32,7 @@ apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev li
 - Build and Run
 
 ```sh
-cd <path-to-rotation_master>/desktop/
+cd <path-to-rotation_master>/src/
 mkdir -p build && cd build
 cmake ..
 make -j4
@@ -42,7 +42,7 @@ make -j4
 
 ## Build in Windows + Visual Studio 2019
 - Configure and Generate a new project using cmake-gui for Visual Studio 2019 64-bit
-    - Where is the source code : <path-to-rotation_master>/desktop/
+    - Where is the source code : <path-to-rotation_master>/src/
     - Where to build the binaries : <path-to-build (any)>
 - Open rotation_master.sln
     - Set `rotation_master` project as a startup project, then build and run
@@ -64,6 +64,6 @@ ctest
 # Measure coverage
 ## Linux
 ```sh
-cd <path-to-rotation_master>/desktop/
+cd <path-to-rotation_master>/src/
 bash ./run_coverage.sh
 ```
