@@ -24,6 +24,9 @@ docker exec -it ubuntu20_rotation_master bash
 apt update
 apt install -y cmake g++
 apt install -y libglu1-mesa-dev mesa-common-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev
+
+# You may also need
+# apt install -y xorg-dev
 ```
 
 - Build and Run
