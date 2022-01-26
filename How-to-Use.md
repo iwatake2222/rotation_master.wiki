@@ -34,7 +34,7 @@ todo
 # Instructions
 ![image](https://user-images.githubusercontent.com/11009876/148997933-0d909ca6-1f50-4b95-bbf2-b33f22cdd10a.png)
 
-## Convert
+## Conversion
 1. Change values in the input area
     - There are two ways to change values
         - Mouse button drag
