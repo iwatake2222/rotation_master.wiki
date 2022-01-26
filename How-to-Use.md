@@ -1,8 +1,7 @@
-# Use on a browser
+# Run on a browser
 - https://iwatake2222.github.io/rotation_master/rotation_master.html
-    - still under development
 
-# Use desktop application
+# Run desktop application
 ## Download the application
 - Find the latest release
     - https://github.com/iwatake2222/rotation_master/releases/latest
